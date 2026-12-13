@@ -1,0 +1,465 @@
+{
+  "id": "homework_20261207",
+  "title": "宿題 2026/12/07 会話レッスン",
+  "description": "For 村上さん20261207.pdf 7ページ（初級会話「中国银行」）",
+  "dialogues": [
+    {
+      "id": "d20261207_1",
+      "title": "初级对话-16 中国银行",
+      "level": "初級 (HSK 2-3)",
+      "topic": "銀行での口座開設（ビザ確認・ネットバンキング登録・両替）",
+      "characters": [
+        {
+          "id": "staff",
+          "name": "工作人员",
+          "gender": "female",
+          "avatar": "🏦",
+          "pitch": 1.0,
+          "rate": 1.0
+        },
+        {
+          "id": "jieming",
+          "name": "杰明",
+          "gender": "male",
+          "avatar": "👨",
+          "pitch": 0.95,
+          "rate": 0.95
+        },
+        {
+          "id": "narrator",
+          "name": "旁白",
+          "gender": "female",
+          "avatar": "⏱️",
+          "pitch": 1.0,
+          "rate": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1207_1",
+          "speaker": "staff",
+          "zh": "先生，您好！需要帮忙吗？",
+          "pinyin": "Xiānsheng, nín hǎo! Xūyào bāngmáng ma?",
+          "ja": "お客様、こんにちは！何かお手伝いしましょうか？",
+          "segments": [
+            "先生，您好！",
+            "需要帮忙吗？"
+          ],
+          "notes": [
+            {
+              "word": "需要",
+              "pinyin": "xūyào",
+              "meaning": "必要とする（HSK3）"
+            },
+            {
+              "word": "帮忙",
+              "pinyin": "bāngmáng",
+              "meaning": "手伝う、手助けする（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1207_2",
+          "speaker": "jieming",
+          "zh": "你好！我要办一张银行卡。",
+          "pinyin": "Nǐ hǎo! Wǒ yào bàn yì zhāng yínhángkǎ.",
+          "ja": "こんにちは！銀行のカードを1枚作りたいのですが。",
+          "segments": [
+            "你好！",
+            "我要办一张银行卡。"
+          ],
+          "notes": [
+            {
+              "word": "办",
+              "pinyin": "bàn",
+              "meaning": "手続きする、処理する（HSK3）"
+            },
+            {
+              "word": "张",
+              "pinyin": "zhāng",
+              "meaning": "枚（カードや紙の量詞）（HSK2）"
+            },
+            {
+              "word": "银行卡",
+              "pinyin": "yínhángkǎ",
+              "meaning": "銀行カード、キャッシュカード"
+            }
+          ]
+        },
+        {
+          "id": "d1207_3",
+          "speaker": "staff",
+          "zh": "好的，请给我看你的护照。",
+          "pinyin": "Hǎo de, qǐng gěi wǒ kàn nǐ de hùzhào.",
+          "ja": "かしこまりました。パスポートを見せてください。",
+          "segments": [
+            "好的，",
+            "请给我看你的护照。"
+          ],
+          "notes": [
+            {
+              "word": "护照",
+              "pinyin": "hùzhào",
+              "meaning": "パスポート（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1207_4",
+          "speaker": "jieming",
+          "zh": "这是护照，给你。",
+          "pinyin": "Zhè shì hùzhào, gěi nǐ.",
+          "ja": "これがパスポートです、どうぞ。",
+          "segments": [
+            "这是护照，",
+            "给你。"
+          ],
+          "notes": []
+        },
+        {
+          "id": "d1207_5",
+          "speaker": "staff",
+          "zh": "谢谢！请问您在中国是学习、还是旅游？",
+          "pinyin": "Xièxie! Qǐngwèn nín zài Zhōngguó shì xuéxí, háishi lǚyóu?",
+          "ja": "ありがとうございます！中国での滞在目的は留学（勉強）ですか、それとも旅行ですか？",
+          "segments": [
+            "谢谢！",
+            "请问您在中国是学习、还是旅游？"
+          ],
+          "notes": [
+            {
+              "word": "请问",
+              "pinyin": "qǐngwèn",
+              "meaning": "すみませんが（お尋ねします）（HSK2）"
+            },
+            {
+              "word": "还是",
+              "pinyin": "háishi",
+              "meaning": "それとも〜か（HSK2）"
+            },
+            {
+              "word": "旅游",
+              "pinyin": "lǚyóu",
+              "meaning": "旅行する（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1207_6",
+          "speaker": "jieming",
+          "zh": "为什么会问这个问题？",
+          "pinyin": "Wèishénme huì wèn zhège wèntí?",
+          "ja": "どうしてその質問をするのですか？",
+          "segments": [
+            "为什么会问这个问题？"
+          ],
+          "notes": [
+            {
+              "word": "为什么",
+              "pinyin": "wèishénme",
+              "meaning": "なぜ、どうして（HSK2）"
+            },
+            {
+              "word": "问题",
+              "pinyin": "wèntí",
+              "meaning": "質問、問題（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1207_7",
+          "speaker": "staff",
+          "zh": "因为有学习签证，才可以办银行卡。如果是旅游签证，就不可以。",
+          "pinyin": "Yīnwèi yǒu xuéxí qiānzhèng, cái kěyǐ bàn yínhángkǎ. Rúguǒ shì lǚyóu qiānzhèng, jiù bù kěyǐ.",
+          "ja": "留学（学習）ビザがあって初めて銀行カードを作れるからです。観光ビザの場合は作れません。",
+          "segments": [
+            "因为有学习签证，才可以办银行卡。",
+            "如果是旅游签证，就不可以。"
+          ],
+          "notes": [
+            {
+              "word": "签证",
+              "pinyin": "qiānzhèng",
+              "meaning": "ビザ、査証"
+            },
+            {
+              "word": "才",
+              "pinyin": "cái",
+              "meaning": "〜して初めて（HSK3）"
+            },
+            {
+              "word": "如果",
+              "pinyin": "rúguǒ",
+              "meaning": "もし〜ならば（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1207_8",
+          "speaker": "jieming",
+          "zh": "我的签证是学习签，签证页在护照里。",
+          "pinyin": "Wǒ de qiānzhèng shì xuéxíqiān, qiānzhèngyè zài hùzhào lǐ.",
+          "ja": "僕のビザは留学ビザです。ビザのページはパスポートの中にあります。",
+          "segments": [
+            "我的签证是学习签，",
+            "签证页在护照里。"
+          ],
+          "notes": [
+            {
+              "word": "学习签",
+              "pinyin": "xuéxíqiān",
+              "meaning": "留学ビザ（学习签证の略）"
+            },
+            {
+              "word": "页",
+              "pinyin": "yè",
+              "meaning": "ページ"
+            }
+          ]
+        },
+        {
+          "id": "d1207_9",
+          "speaker": "staff",
+          "zh": "好的，我看看。请问你有学生证吗？",
+          "pinyin": "Hǎo de, wǒ kànkan. Qǐngwèn nǐ yǒu xuéshengzhèng ma?",
+          "ja": "はい、拝見しますね。学生証はお持ちですか？",
+          "segments": [
+            "好的，我看看。",
+            "请问你有学生证吗？"
+          ],
+          "notes": [
+            {
+              "word": "学生证",
+              "pinyin": "xuéshengzhèng",
+              "meaning": "学生証"
+            }
+          ]
+        },
+        {
+          "id": "d1207_10",
+          "speaker": "jieming",
+          "zh": "有，在这儿。",
+          "pinyin": "Yǒu, zài zhèr.",
+          "ja": "はい、ここにあります。",
+          "segments": [
+            "有，在这儿。"
+          ],
+          "notes": [
+            {
+              "word": "这儿",
+              "pinyin": "zhèr",
+              "meaning": "ここ（HSK1）"
+            }
+          ]
+        },
+        {
+          "id": "d1207_11",
+          "speaker": "staff",
+          "zh": "谢谢！",
+          "pinyin": "Xièxie!",
+          "ja": "ありがとうございます！",
+          "segments": [
+            "谢谢！"
+          ],
+          "notes": []
+        },
+        {
+          "id": "d1207_12",
+          "speaker": "jieming",
+          "zh": "对了，请你帮我开网银，这样方便在网上买东西。",
+          "pinyin": "Duìle, qǐng nǐ bāng wǒ kāi wǎngyín, zhèyàng fāngbiàn zài wǎngshàng mǎi dōngxi.",
+          "ja": "そうだ、ネットバンキングも開通してもらえますか？そうすればネットで買い物するのに便利なので。",
+          "segments": [
+            "对了，请你帮我开网银，",
+            "这样方便在网上买东西。"
+          ],
+          "notes": [
+            {
+              "word": "对了",
+              "pinyin": "duìle",
+              "meaning": "そうだ、ところで（話題を変える表現）"
+            },
+            {
+              "word": "网银",
+              "pinyin": "wǎngyín",
+              "meaning": "ネットバンキング（网上银行の略）"
+            },
+            {
+              "word": "方便",
+              "pinyin": "fāngbiàn",
+              "meaning": "便利だ（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1207_13",
+          "speaker": "staff",
+          "zh": "可以，请填表。",
+          "pinyin": "Kěyǐ, qǐng tián biǎo.",
+          "ja": "承知しました。申込書にご記入ください。",
+          "segments": [
+            "可以，",
+            "请填表。"
+          ],
+          "notes": [
+            {
+              "word": "填表",
+              "pinyin": "tián biǎo",
+              "meaning": "フォーム・用紙に記入する"
+            }
+          ]
+        },
+        {
+          "id": "d1207_14",
+          "speaker": "narrator",
+          "zh": "2分钟后...",
+          "pinyin": "Liǎng fēnzhōng hòu...",
+          "ja": "2分後……",
+          "segments": [
+            "2分钟后..."
+          ],
+          "notes": [
+            {
+              "word": "分钟",
+              "pinyin": "fēnzhōng",
+              "meaning": "〜分間（HSK1）"
+            },
+            {
+              "word": "后",
+              "pinyin": "hòu",
+              "meaning": "〜後（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1207_15",
+          "speaker": "jieming",
+          "zh": "填好了，给你。",
+          "pinyin": "Tián hǎo le, gěi nǐ.",
+          "ja": "記入できました、どうぞ。",
+          "segments": [
+            "填好了，",
+            "给你。"
+          ],
+          "notes": [
+            {
+              "word": "填好",
+              "pinyin": "tián hǎo",
+              "meaning": "書き終える、記入完了する"
+            }
+          ]
+        },
+        {
+          "id": "d1207_16",
+          "speaker": "staff",
+          "zh": "谢谢！请在这里签字。",
+          "pinyin": "Xièxie! Qǐng zài zhèlǐ qiānzì.",
+          "ja": "ありがとうございます！こちらにご署名をお願いします。",
+          "segments": [
+            "谢谢！",
+            "请在这里签字。"
+          ],
+          "notes": [
+            {
+              "word": "签字",
+              "pinyin": "qiānzì",
+              "meaning": "サインする、署名する"
+            }
+          ]
+        },
+        {
+          "id": "d1207_17",
+          "speaker": "jieming",
+          "zh": "好的。",
+          "pinyin": "Hǎo de.",
+          "ja": "わかりました。",
+          "segments": [
+            "好的。"
+          ],
+          "notes": []
+        },
+        {
+          "id": "d1207_18",
+          "speaker": "staff",
+          "zh": "这是你的银行卡。请问还有什么需要吗？",
+          "pinyin": "Zhè shì nǐ de yínhángkǎ. Qǐngwèn hái yǒu shénme xūyào ma?",
+          "ja": "こちらがお客様の銀行カードです。他に何かご用件はございますか？",
+          "segments": [
+            "这是你的银行卡。",
+            "请问还有什么需要吗？"
+          ],
+          "notes": []
+        },
+        {
+          "id": "d1207_19",
+          "speaker": "jieming",
+          "zh": "我想用英镑换人民币，这是100英镑。",
+          "pinyin": "Wǒ xiǎng yòng Yīngbàng huàn Rénmínbì, zhè shì yìbǎi Yīngbàng.",
+          "ja": "イギリスポンドを人民元に両替したいのですが、これ100ポンドです。",
+          "segments": [
+            "我想用英镑换人民币，",
+            "这是100英镑。"
+          ],
+          "notes": [
+            {
+              "word": "英镑",
+              "pinyin": "Yīngbàng",
+              "meaning": "イギリスポンド"
+            },
+            {
+              "word": "换",
+              "pinyin": "huàn",
+              "meaning": "両替する、交換する（HSK3）"
+            },
+            {
+              "word": "人民币",
+              "pinyin": "Rénmínbì",
+              "meaning": "人民元"
+            }
+          ]
+        },
+        {
+          "id": "d1207_20",
+          "speaker": "staff",
+          "zh": "好的，给您880块人民币。",
+          "pinyin": "Hǎo de, gěi nín bābǎi bāshí kuài Rénmínbì.",
+          "ja": "かしこまりました。880元になります、どうぞ。",
+          "segments": [
+            "好的，",
+            "给您880块人民币。"
+          ],
+          "notes": [
+            {
+              "word": "块",
+              "pinyin": "kuài",
+              "meaning": "元（口語での通貨単位）（HSK1）"
+            }
+          ]
+        },
+        {
+          "id": "d1207_21",
+          "speaker": "jieming",
+          "zh": "谢谢你！再见！",
+          "pinyin": "Xièxie nǐ! Zàijiàn!",
+          "ja": "ありがとうございます！さようなら！",
+          "segments": [
+            "谢谢你！",
+            "再见！"
+          ],
+          "notes": []
+        },
+        {
+          "id": "d1207_22",
+          "speaker": "staff",
+          "zh": "再见！",
+          "pinyin": "Zàijiàn!",
+          "ja": "さようなら！",
+          "segments": [
+            "再见！"
+          ],
+          "notes": []
+        }
+      ]
+    }
+  ]
+}

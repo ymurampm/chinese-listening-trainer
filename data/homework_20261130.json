@@ -1,0 +1,542 @@
+{
+  "id": "homework_20261130",
+  "title": "宿題 2026/11/30 会話レッスン",
+  "description": "For 村上さん20261130.pdf 8ページ（初級会話「疯狂的网购」）",
+  "dialogues": [
+    {
+      "id": "d20261130_1",
+      "title": "初级对话-15 疯狂的网购",
+      "level": "初級 (HSK 2-3)",
+      "topic": "中国のネットショッピング（JD・淘宝・宅配スピード・独身の日セール）",
+      "characters": [
+        {
+          "id": "jieming",
+          "name": "杰明",
+          "gender": "male",
+          "avatar": "👨",
+          "pitch": 0.95,
+          "rate": 0.95
+        },
+        {
+          "id": "sufei",
+          "name": "苏飞",
+          "gender": "female",
+          "avatar": "👧",
+          "pitch": 1.05,
+          "rate": 0.95
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1130_1",
+          "speaker": "jieming",
+          "zh": "我发现，在中国网购太流行了！",
+          "pinyin": "Wǒ fāxiàn, zài Zhōngguó wǎnggòu tài liúxíng le!",
+          "ja": "中国ではネットショッピングがすごく流行っていることに気づいたよ！",
+          "segments": [
+            "我发现，",
+            "在中国网购太流行了！"
+          ],
+          "notes": [
+            {
+              "word": "发现",
+              "pinyin": "fāxiàn",
+              "meaning": "気づく、発見する（HSK3）"
+            },
+            {
+              "word": "网购",
+              "pinyin": "wǎnggòu",
+              "meaning": "ネットショッピング、オンライン購入"
+            },
+            {
+              "word": "流行",
+              "pinyin": "liúxíng",
+              "meaning": "流行する、人気がある（HSK4）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_2",
+          "speaker": "sufei",
+          "zh": "你不知道吗？中国是世界上最大的网购市场。",
+          "pinyin": "Nǐ bù zhīdào ma? Zhōngguó shì shìjiè shàng zuì dà de wǎnggòu shìchǎng.",
+          "ja": "知らなかったの？中国は世界最大のネットショッピング市場なんだよ。",
+          "segments": [
+            "你不知道吗？",
+            "中国是世界上最大的网购市场。"
+          ],
+          "notes": [
+            {
+              "word": "世界",
+              "pinyin": "shìjiè",
+              "meaning": "世界（HSK3）"
+            },
+            {
+              "word": "最大",
+              "pinyin": "zuì dà",
+              "meaning": "最大の、一番大きい"
+            },
+            {
+              "word": "市场",
+              "pinyin": "shìchǎng",
+              "meaning": "市場、マーケット（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_3",
+          "speaker": "jieming",
+          "zh": "真的吗？",
+          "pinyin": "Zhēn de ma?",
+          "ja": "本当なの？",
+          "segments": [
+            "真的吗？"
+          ],
+          "notes": [
+            {
+              "word": "真的",
+              "pinyin": "zhēn de",
+              "meaning": "本当だ、本当に（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_4",
+          "speaker": "sufei",
+          "zh": "当然！这些年，大家都网购。网购很便宜，选择也多。",
+          "pinyin": "Dāngrán! Zhèxiē nián, dàjiā dōu wǎnggòu. Wǎnggòu hěn piányi, xuǎnzé yě duō.",
+          "ja": "もちろん！ここ数年、みんなネットで買うよ。安いし、選択肢も多いからね。",
+          "segments": [
+            "当然！",
+            "这些年，大家都网购。",
+            "网购很便宜，选择也多。"
+          ],
+          "notes": [
+            {
+              "word": "当然",
+              "pinyin": "dāngrán",
+              "meaning": "もちろん、当然（HSK3）"
+            },
+            {
+              "word": "便宜",
+              "pinyin": "piányi",
+              "meaning": "安い（HSK2）"
+            },
+            {
+              "word": "选择",
+              "pinyin": "xuǎnzé",
+              "meaning": "選ぶ、選択肢（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_5",
+          "speaker": "jieming",
+          "zh": "在中国，大的网购平台有哪些？",
+          "pinyin": "Zài Zhōngguó, dà de wǎnggòu píngtái yǒu nǎxiē?",
+          "ja": "中国で大きなネットショッピングのプラットフォームにはどんなものがあるの？",
+          "segments": [
+            "在中国，",
+            "大的网购平台有哪些？"
+          ],
+          "notes": [
+            {
+              "word": "平台",
+              "pinyin": "píngtái",
+              "meaning": "プラットフォーム"
+            },
+            {
+              "word": "哪些",
+              "pinyin": "nǎxiē",
+              "meaning": "どれら、どの〜（複数）（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_6",
+          "speaker": "sufei",
+          "zh": "当然是“京东”和“淘宝”。",
+          "pinyin": "Dāngrán shì \"Jīngdōng\" hé \"Táobǎo\".",
+          "ja": "もちろん「京東（JD.com）」と「淘宝（タオバオ）」だよ。",
+          "segments": [
+            "当然是“京东”和“淘宝”。"
+          ],
+          "notes": [
+            {
+              "word": "京东",
+              "pinyin": "Jīngdōng",
+              "meaning": "JD.com（中国の大手ECサイト）"
+            },
+            {
+              "word": "淘宝",
+              "pinyin": "Táobǎo",
+              "meaning": "Taobao（アリババ系のECサイト）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_7",
+          "speaker": "jieming",
+          "zh": "哪个更好？",
+          "pinyin": "Nǎge gèng hǎo?",
+          "ja": "どっちがより良いの？",
+          "segments": [
+            "哪个更好？"
+          ],
+          "notes": [
+            {
+              "word": "哪个",
+              "pinyin": "nǎge",
+              "meaning": "どれ、どちら（HSK1）"
+            },
+            {
+              "word": "更",
+              "pinyin": "gèng",
+              "meaning": "さらに、もっと（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_8",
+          "speaker": "sufei",
+          "zh": "我觉得都差不多，有些人用“京东”，有些人用“淘宝”，还有一些都用。",
+          "pinyin": "Wǒ juéde dōu chàbuduō, yǒuxiē rén yòng \"Jīngdōng\", yǒuxiē rén yòng \"Táobǎo\", hái yǒu yìxiē dōu yòng.",
+          "ja": "どれもだいたい同じだと思うよ。「京東」を使う人もいれば、「淘宝」を使う人もいるし、両方使う人もいるよ。",
+          "segments": [
+            "我觉得都差不多，",
+            "有些人用“京东”，",
+            "有些人用“淘宝”，",
+            "还有一些都用。"
+          ],
+          "notes": [
+            {
+              "word": "差不多",
+              "pinyin": "chàbuduō",
+              "meaning": "だいたい同じ、ほぼ（HSK3）"
+            },
+            {
+              "word": "有些",
+              "pinyin": "yǒuxiē",
+              "meaning": "いくつかの、一部の（HSK3）"
+            },
+            {
+              "word": "一些",
+              "pinyin": "yìxiē",
+              "meaning": "少し、いくつか（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_9",
+          "speaker": "jieming",
+          "zh": "你呢？",
+          "pinyin": "Nǐ ne?",
+          "ja": "君はどうなの？",
+          "segments": [
+            "你呢？"
+          ],
+          "notes": []
+        },
+        {
+          "id": "d1130_10",
+          "speaker": "sufei",
+          "zh": "我也都用，我的手机上有“京东”和“淘宝”的手机程序，你看。",
+          "pinyin": "Wǒ yě dōu yòng, wǒ de shǒujī shàng yǒu \"Jīngdōng\" hé \"Táobǎo\" de shǒujī chéngxù, nǐ kàn.",
+          "ja": "私も両方使ってるよ。私のスマホに「京東」と「淘宝」のアプリが入ってるの、ほら見て。",
+          "segments": [
+            "我也都用，",
+            "我的手机上有“京东”和“淘宝”的手机程序，",
+            "你看。"
+          ],
+          "notes": [
+            {
+              "word": "手机",
+              "pinyin": "shǒujī",
+              "meaning": "携帯電話、スマホ（HSK2）"
+            },
+            {
+              "word": "程序",
+              "pinyin": "chéngxù",
+              "meaning": "プログラム、アプリ（手机程序＝スマホアプリ）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_11",
+          "speaker": "jieming",
+          "zh": "你今天穿的新鞋子也是网购的吗？",
+          "pinyin": "Nǐ jīntiān chuān de xīn xiézi yě shì wǎnggòu de ma?",
+          "ja": "今日履いている新しい靴もネットで買ったの？",
+          "segments": [
+            "你今天穿的新鞋子",
+            "也是网购的吗？"
+          ],
+          "notes": [
+            {
+              "word": "穿",
+              "pinyin": "chuān",
+              "meaning": "着る、履く（HSK2）"
+            },
+            {
+              "word": "鞋子",
+              "pinyin": "xiézi",
+              "meaning": "靴（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_12",
+          "speaker": "sufei",
+          "zh": "对！这是我昨天在“京东”上买的，今天早上就到了。",
+          "pinyin": "Duì! Zhè shì wǒ zuótiān zài \"Jīngdōng\" shàng mǎi de, jīntiān zǎoshang jiù dào le.",
+          "ja": "そう！これ昨日「京東」で買ったんだけど、今朝もう届いたんだよ。",
+          "segments": [
+            "对！",
+            "这是我昨天在“京东”上买的，",
+            "今天早上就到了。"
+          ],
+          "notes": [
+            {
+              "word": "昨天",
+              "pinyin": "zuótiān",
+              "meaning": "昨日（HSK1）"
+            },
+            {
+              "word": "早上",
+              "pinyin": "zǎoshang",
+              "meaning": "朝（HSK2）"
+            },
+            {
+              "word": "就",
+              "pinyin": "jiù",
+              "meaning": "（予想より早く）もう、すぐに（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_13",
+          "speaker": "jieming",
+          "zh": "怎么这么快？",
+          "pinyin": "Zěnme zhème kuài?",
+          "ja": "どうしてこんなに早いの？",
+          "segments": [
+            "怎么这么快？"
+          ],
+          "notes": [
+            {
+              "word": "怎么",
+              "pinyin": "zěnme",
+              "meaning": "どうして、なぜ（HSK1）"
+            },
+            {
+              "word": "快",
+              "pinyin": "kuài",
+              "meaning": "早い、速い（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_14",
+          "speaker": "sufei",
+          "zh": "对啊！因为“京东”的速度最快。",
+          "pinyin": "Duì a! Yīnwèi \"Jīngdōng\" de sùdù zuì kuài.",
+          "ja": "そうなの！「京東」の配送スピードが一番速いからね。",
+          "segments": [
+            "对啊！",
+            "因为“京东”的速度最快。"
+          ],
+          "notes": [
+            {
+              "word": "因为",
+              "pinyin": "yīnwèi",
+              "meaning": "なぜなら〜だから（HSK2）"
+            },
+            {
+              "word": "速度",
+              "pinyin": "sùdù",
+              "meaning": "スピード、速度（HSK4）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_15",
+          "speaker": "jieming",
+          "zh": "中国很大，所以，我觉得很难相信一天就到了。",
+          "pinyin": "Zhōngguó hěn dà, suǒyǐ, wǒ juéde hěn nán xiāngxìn yì tiān jiù dào le.",
+          "ja": "中国はとても広いから、1日で届くなんてなかなか信じられないよ。",
+          "segments": [
+            "中国很大，",
+            "所以，我觉得很难相信一天就到了。"
+          ],
+          "notes": [
+            {
+              "word": "所以",
+              "pinyin": "suǒyǐ",
+              "meaning": "だから、それで（HSK2）"
+            },
+            {
+              "word": "相信",
+              "pinyin": "xiāngxìn",
+              "meaning": "信じる（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_16",
+          "speaker": "sufei",
+          "zh": "其实，“淘宝”速度也可以。你同学们呢，也会网购吗？",
+          "pinyin": "Qíshí, \"Táobǎo\" sùdù yě kěyǐ. Nǐ tóngxuémen ne, yě huì wǎnggòu ma?",
+          "ja": "実は「淘宝」もスピードは悪くないよ。あなたのクラスメートたちもネットショッピングをするの？",
+          "segments": [
+            "其实，“淘宝”速度也可以。",
+            "你同学们呢，也会网购吗？"
+          ],
+          "notes": [
+            {
+              "word": "其实",
+              "pinyin": "qíshí",
+              "meaning": "実は、実際は（HSK3）"
+            },
+            {
+              "word": "同学",
+              "pinyin": "tóngxué",
+              "meaning": "クラスメート、同級生（HSK1）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_17",
+          "speaker": "jieming",
+          "zh": "他们更疯狂，天天网购，天天收包裹。",
+          "pinyin": "Tāmen gèng fēngkuáng, tiāntiān wǎnggòu, tiāntiān shōu bāoguǒ.",
+          "ja": "彼らはもっとすごい（熱狂的）だよ。毎日ネットで買って、毎日荷物を受け取ってるんだ。",
+          "segments": [
+            "他们更疯狂，",
+            "天天网购，",
+            "天天收包裹。"
+          ],
+          "notes": [
+            {
+              "word": "疯狂",
+              "pinyin": "fēngkuáng",
+              "meaning": "熱狂的だ、夢中になっている"
+            },
+            {
+              "word": "天天",
+              "pinyin": "tiāntiān",
+              "meaning": "毎日（HSK2）"
+            },
+            {
+              "word": "收",
+              "pinyin": "shōu",
+              "meaning": "受け取る（HSK3）"
+            },
+            {
+              "word": "包裹",
+              "pinyin": "bāoguǒ",
+              "meaning": "小包、宅配便の荷物"
+            }
+          ]
+        },
+        {
+          "id": "d1130_18",
+          "speaker": "sufei",
+          "zh": "11月11号的网购节，才是最疯狂的。",
+          "pinyin": "Shíyī yuè shíyī hào de wǎnggòujié, cái shì zuì fēngkuáng de.",
+          "ja": "11月11日のネットショッピング・セール（独身の日）こそが一番熱狂的なんだよ。",
+          "segments": [
+            "11月11号的网购节，",
+            "才是最疯狂的。"
+          ],
+          "notes": [
+            {
+              "word": "网购节",
+              "pinyin": "wǎnggòujié",
+              "meaning": "ネットショッピング祭（11月11日の「双十一」セール）"
+            },
+            {
+              "word": "才",
+              "pinyin": "cái",
+              "meaning": "〜こそ（強調）（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_19",
+          "speaker": "jieming",
+          "zh": "对！我听说很多东西也会打折。",
+          "pinyin": "Duì! Wǒ tīngshuō hěn duō dōngxi yě huì dǎzhé.",
+          "ja": "そうそう！たくさんの商品も割引されるって聞いたよ。",
+          "segments": [
+            "对！",
+            "我听说很多东西也会打折。"
+          ],
+          "notes": [
+            {
+              "word": "听说",
+              "pinyin": "tīngshuō",
+              "meaning": "〜と聞く、〜だそうだ（HSK2）"
+            },
+            {
+              "word": "打折",
+              "pinyin": "dǎzhé",
+              "meaning": "割引する、セールをする（HSK4）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_20",
+          "speaker": "sufei",
+          "zh": "下个月就是11月份了，你准备好了吗？",
+          "pinyin": "Xià ge yuè jiù shì shíyī yuèfèn le, nǐ zhǔnbèi hǎo le ma?",
+          "ja": "来月はもう11月だね、準備はできた？",
+          "segments": [
+            "下个月就是11月份了，",
+            "你准备好了吗？"
+          ],
+          "notes": [
+            {
+              "word": "下个月",
+              "pinyin": "xià ge yuè",
+              "meaning": "来月（HSK1）"
+            },
+            {
+              "word": "月份",
+              "pinyin": "yuèfèn",
+              "meaning": "月（〜月という月そのもの）"
+            },
+            {
+              "word": "准备",
+              "pinyin": "zhǔnbèi",
+              "meaning": "準備する（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1130_21",
+          "speaker": "jieming",
+          "zh": "当然！我今天就去下载“京东”的手机程序，试一试。",
+          "pinyin": "Dāngrán! Wǒ jīntiān jiù qù xiàzài \"Jīngdōng\" de shǒujī chéngxù, shìyishì.",
+          "ja": "もちろん！今日さっそく「京東」のアプリをダウンロードして、試してみるよ。",
+          "segments": [
+            "当然！",
+            "我今天就去下载“京东”的手机程序，",
+            "试一试。"
+          ],
+          "notes": [
+            {
+              "word": "下载",
+              "pinyin": "xiàzài",
+              "meaning": "ダウンロードする"
+            },
+            {
+              "word": "试一试",
+              "pinyin": "shìyishì",
+              "meaning": "ちょっと試してみる（HSK3）"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
