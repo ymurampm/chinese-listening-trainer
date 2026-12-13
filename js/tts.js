@@ -11,6 +11,8 @@ class DialogueTTSEngine {
         this.femaleVoice = null;
         this.maleVoice = null;
         this.rate = 0.85;             // Global playback rate (0.5 to 1.5)
+        this._activeUtterance = null; // Prevent iOS Safari GC mid-speech
+        this._speakTimer = null;
         
         this.isPlaying = false;
         this.isPaused = false;
@@ -32,13 +34,6 @@ class DialogueTTSEngine {
     }
 
     init() {
-        // Unlock browser audio context with dummy utterance (exact trainer.html mechanism)
-        if (typeof window !== 'undefined' && window.speechSynthesis) {
-            try {
-                window.speechSynthesis.speak(new SpeechSynthesisUtterance(""));
-            } catch (e) {}
-        }
-
         this.autoSelectVoice();
         if (typeof window !== 'undefined' && window.speechSynthesis && window.speechSynthesis.onvoiceschanged !== undefined) {
             window.speechSynthesis.onvoiceschanged = () => this.autoSelectVoice();
@@ -115,7 +110,12 @@ class DialogueTTSEngine {
     stop() {
         this.isPlaying = false;
         this.isPaused = false;
-        if (this.synth) {
+        if (this._speakTimer) {
+            clearTimeout(this._speakTimer);
+            this._speakTimer = null;
+        }
+        this._activeUtterance = null;
+        if (this.synth && (this.synth.speaking || this.synth.pending)) {
             this.synth.cancel();
         }
     }
@@ -244,14 +244,24 @@ class DialogueTTSEngine {
             return;
         }
 
-        if (!this.selectedVoice && window.speechSynthesis) {
+        const synth = window.speechSynthesis;
+        if (!this.selectedVoice) {
             this.autoSelectVoice();
         }
 
-        window.speechSynthesis.cancel();
+        if (this._speakTimer) {
+            clearTimeout(this._speakTimer);
+            this._speakTimer = null;
+        }
 
         const cleanText = text.replace(/[\(\)（）]/g, '');
+        if (!cleanText.trim()) {
+            if (onEnd) onEnd();
+            return;
+        }
+
         const utterance = new SpeechSynthesisUtterance(cleanText);
+        this._activeUtterance = utterance;
         
         let voiceToUse = this.selectedVoice;
         if (charObj) {
@@ -264,20 +274,44 @@ class DialogueTTSEngine {
 
         if (voiceToUse) {
             utterance.voice = voiceToUse;
+            utterance.lang = voiceToUse.lang || 'zh-CN';
+        } else {
+            utterance.lang = 'zh-CN';
         }
-        utterance.lang = 'zh-CN';
         utterance.rate = Math.max(0.4, Math.min(1.5, parseFloat(rate)));
         utterance.pitch = (charObj && typeof charObj.pitch === 'number') ? charObj.pitch : 1.0;
 
-        utterance.onend = () => {
+        let finished = false;
+        const finishOnce = () => {
+            if (finished) return;
+            finished = true;
+            if (this._activeUtterance === utterance) {
+                this._activeUtterance = null;
+            }
             if (onEnd) onEnd();
         };
 
+        utterance.onend = finishOnce;
         utterance.onerror = (e) => {
             console.error('SpeechSynthesis error:', e);
-            if (onEnd) onEnd();
+            finishOnce();
         };
 
-        window.speechSynthesis.speak(utterance);
+        const doSpeak = () => {
+            if (synth.paused) {
+                synth.resume();
+            }
+            synth.speak(utterance);
+        };
+
+        if (synth.speaking || synth.pending) {
+            synth.cancel();
+            this._speakTimer = setTimeout(() => {
+                this._speakTimer = null;
+                doSpeak();
+            }, 60);
+        } else {
+            doSpeak();
+        }
     }
 }
