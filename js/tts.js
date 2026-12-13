@@ -13,6 +13,11 @@ class DialogueTTSEngine {
         this.rate = 0.85;             // Global playback rate (0.5 to 1.5)
         this._activeUtterance = null; // Prevent iOS Safari GC mid-speech
         this._speakTimer = null;
+        this._audioCtx = null;
+        this._isIOS = typeof navigator !== 'undefined' && (
+            /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+            (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
+        );
         
         this.isPlaying = false;
         this.isPaused = false;
@@ -38,6 +43,24 @@ class DialogueTTSEngine {
         if (typeof window !== 'undefined' && window.speechSynthesis && window.speechSynthesis.onvoiceschanged !== undefined) {
             window.speechSynthesis.onvoiceschanged = () => this.autoSelectVoice();
         }
+    }
+
+    unlockAudio() {
+        try {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (!AudioCtx) return;
+            if (!this._audioCtx) {
+                this._audioCtx = new AudioCtx();
+            }
+            if (this._audioCtx.state === 'suspended') {
+                this._audioCtx.resume();
+            }
+            const buffer = this._audioCtx.createBuffer(1, 1, 22050);
+            const source = this._audioCtx.createBufferSource();
+            source.buffer = buffer;
+            source.connect(this._audioCtx.destination);
+            source.start(0);
+        } catch (e) {}
     }
 
     autoSelectVoice() {
@@ -245,7 +268,9 @@ class DialogueTTSEngine {
         }
 
         const synth = window.speechSynthesis;
-        if (!this.selectedVoice) {
+        if (this._isIOS) {
+            this.unlockAudio();
+        } else if (!this.selectedVoice) {
             this.autoSelectVoice();
         }
 
@@ -263,20 +288,26 @@ class DialogueTTSEngine {
         const utterance = new SpeechSynthesisUtterance(cleanText);
         this._activeUtterance = utterance;
         
-        let voiceToUse = this.selectedVoice;
-        if (charObj) {
-            if (charObj.gender === 'male' && this.maleVoice) {
-                voiceToUse = this.maleVoice;
-            } else if (charObj.gender === 'female' && this.femaleVoice) {
-                voiceToUse = this.femaleVoice;
-            }
-        }
-
-        if (voiceToUse) {
-            utterance.voice = voiceToUse;
-            utterance.lang = voiceToUse.lang || 'zh-CN';
-        } else {
+        if (this._isIOS) {
+            // On iOS Safari, setting utterance.voice from getVoices() can silently fail for some system/Siri voices.
+            // Setting lang = 'zh-CN' without utterance.voice lets iOS AVSpeechSynthesizer pick the active zh-CN voice reliably.
             utterance.lang = 'zh-CN';
+        } else {
+            let voiceToUse = this.selectedVoice;
+            if (charObj) {
+                if (charObj.gender === 'male' && this.maleVoice) {
+                    voiceToUse = this.maleVoice;
+                } else if (charObj.gender === 'female' && this.femaleVoice) {
+                    voiceToUse = this.femaleVoice;
+                }
+            }
+
+            if (voiceToUse) {
+                utterance.voice = voiceToUse;
+                utterance.lang = voiceToUse.lang || 'zh-CN';
+            } else {
+                utterance.lang = 'zh-CN';
+            }
         }
         utterance.rate = Math.max(0.4, Math.min(1.5, parseFloat(rate)));
         utterance.pitch = (charObj && typeof charObj.pitch === 'number') ? charObj.pitch : 1.0;
