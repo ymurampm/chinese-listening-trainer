@@ -48,6 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
     async function loadData() {
         try {
             const files = [
+                './data/homework_20261228.json',
                 './data/homework_20261214.json',
                 './data/homework_20261207.json',
                 './data/homework_20261130.json',

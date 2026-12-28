@@ -1,0 +1,519 @@
+{
+  "id": "homework_20261228",
+  "title": "宿題 2026/12/28 会話レッスン",
+  "description": "For 村上さん20261228.pdf 12ページ（初級会話「你的狗真可爱」）",
+  "dialogues": [
+    {
+      "id": "d20261228_1",
+      "title": "初级对话-18 你的狗真可爱",
+      "level": "初級 (HSK 2-3)",
+      "topic": "愛犬（ペット）の紹介・外見や性格・日常の習慣",
+      "characters": [
+        {
+          "id": "jieming",
+          "name": "杰明",
+          "gender": "male",
+          "avatar": "👨",
+          "pitch": 0.95,
+          "rate": 0.95
+        },
+        {
+          "id": "lili",
+          "name": "李丽",
+          "gender": "female",
+          "avatar": "👩",
+          "pitch": 1.05,
+          "rate": 0.95
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1228_1",
+          "speaker": "jieming",
+          "zh": "哇！这是你的狗吗？",
+          "pinyin": "Wa! Zhè shì nǐ de gǒu ma?",
+          "ja": "わあ！これ君の犬なの？",
+          "segments": [
+            "哇！",
+            "这是你的狗吗？"
+          ],
+          "notes": [
+            {
+              "word": "狗",
+              "pinyin": "gǒu",
+              "meaning": "犬（HSK1）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_2",
+          "speaker": "lili",
+          "zh": "是的。它就是我经常跟你说的大宝贝！",
+          "pinyin": "Shì de. Tā jiùshì wǒ jīngcháng gēn nǐ shuō de dà bǎobèi!",
+          "ja": "そうだよ。この子がよくあなたに話していた大切な家族（かわいい子）だよ！",
+          "segments": [
+            "是的。",
+            "它就是我经常跟你说的大宝贝！"
+          ],
+          "notes": [
+            {
+              "word": "它",
+              "pinyin": "tā",
+              "meaning": "それ、動物を指す「彼/彼女」（HSK2）"
+            },
+            {
+              "word": "宝贝",
+              "pinyin": "bǎobèi",
+              "meaning": "宝物、かわいい子（ペットや子どもへの愛称）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_3",
+          "speaker": "jieming",
+          "zh": "真可爱！它叫什么名字？",
+          "pinyin": "Zhēn kě'ài! Tā jiào shénme míngzi?",
+          "ja": "本当にかわいいね！名前は何ていうの？",
+          "segments": [
+            "真可爱！",
+            "它叫什么名字？"
+          ],
+          "notes": [
+            {
+              "word": "可爱",
+              "pinyin": "kě'ài",
+              "meaning": "かわいい（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_4",
+          "speaker": "lili",
+          "zh": "它叫胖胖。",
+          "pinyin": "Tā jiào Pàngpang.",
+          "ja": "パンパン（おデブちゃん）って言うの。",
+          "segments": [
+            "它叫胖胖。"
+          ],
+          "notes": [
+            {
+              "word": "胖",
+              "pinyin": "pàng",
+              "meaning": "太っている、ぽっちゃりしている（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_5",
+          "speaker": "jieming",
+          "zh": "嗯！这个名字很适合它。因为它真的有点儿胖！",
+          "pinyin": "Ǹg! Zhège míngzi hěn shìhé tā. Yīnwèi tā zhēn de yǒudiǎnr pàng!",
+          "ja": "うん！この名前すごく合ってるね。本当にちょっとぽっちゃりしてるから！",
+          "segments": [
+            "嗯！这个名字很适合它。",
+            "因为它真的有点儿胖！"
+          ],
+          "notes": [
+            {
+              "word": "适合",
+              "pinyin": "shìhé",
+              "meaning": "似合う、合っている（HSK4）"
+            },
+            {
+              "word": "有点儿",
+              "pinyin": "yǒudiǎnr",
+              "meaning": "少し、ちょっと（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_6",
+          "speaker": "lili",
+          "zh": "对，我觉得胖一点的狗更可爱！",
+          "pinyin": "Duì, wǒ juéde pàng yìdiǎn de gǒu gèng kě'ài!",
+          "ja": "そう、ちょっと太めの犬のほうがもっとかわいいと思うの！",
+          "segments": [
+            "对，",
+            "我觉得胖一点的狗更可爱！"
+          ],
+          "notes": [
+            {
+              "word": "一点",
+              "pinyin": "yìdiǎn",
+              "meaning": "少し（形容詞の後ろで「もう少し〜」）（HSK1）"
+            },
+            {
+              "word": "更",
+              "pinyin": "gèng",
+              "meaning": "さらに、もっと（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_7",
+          "speaker": "jieming",
+          "zh": "它今年多大了？",
+          "pinyin": "Tā jīnnián duō dà le?",
+          "ja": "今年で何歳になったの？",
+          "segments": [
+            "它今年多大了？"
+          ],
+          "notes": [
+            {
+              "word": "多大",
+              "pinyin": "duō dà",
+              "meaning": "何歳（年齢を尋ねる表現）（HSK1）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_8",
+          "speaker": "lili",
+          "zh": "五岁半了！",
+          "pinyin": "Wǔ suì bàn le!",
+          "ja": "5歳半だよ！",
+          "segments": [
+            "五岁半了！"
+          ],
+          "notes": [
+            {
+              "word": "岁",
+              "pinyin": "suì",
+              "meaning": "〜歳（HSK1）"
+            },
+            {
+              "word": "半",
+              "pinyin": "bàn",
+              "meaning": "半分、半（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_9",
+          "speaker": "jieming",
+          "zh": "我很喜欢它的毛，很软！而且是我最喜欢的白色和棕色。",
+          "pinyin": "Wǒ hěn xǐhuan tā de máo, hěn ruǎn! Érqiě shì wǒ zuì xǐhuan de báisè hé zōngsè.",
+          "ja": "毛並みがすごくいいね、とても柔らかい！しかも僕の一番好きな白と茶色だし。",
+          "segments": [
+            "我很喜欢它的毛，很软！",
+            "而且是我最喜欢的白色和棕色。"
+          ],
+          "notes": [
+            {
+              "word": "毛",
+              "pinyin": "máo",
+              "meaning": "毛、体毛"
+            },
+            {
+              "word": "软",
+              "pinyin": "ruǎn",
+              "meaning": "柔らかい"
+            },
+            {
+              "word": "白色",
+              "pinyin": "báisè",
+              "meaning": "白色（HSK2）"
+            },
+            {
+              "word": "棕色",
+              "pinyin": "zōngsè",
+              "meaning": "茶色、ブラウン"
+            }
+          ]
+        },
+        {
+          "id": "d1228_10",
+          "speaker": "lili",
+          "zh": "它的毛太多了！冬天还好，夏天很热，我得给它剪毛。",
+          "pinyin": "Tā de máo tài duō le! Dōngtiān hái hǎo, xiàtiān hěn rè, wǒ děi gěi tā jiǎn máo.",
+          "ja": "毛が多すぎるのよ！冬はまだいいけど、夏は暑いから毛を刈ってあげないといけないの。",
+          "segments": [
+            "它的毛太多了！",
+            "冬天还好，夏天很热，",
+            "我得给它剪毛。"
+          ],
+          "notes": [
+            {
+              "word": "冬天",
+              "pinyin": "dōngtiān",
+              "meaning": "冬（HSK3）"
+            },
+            {
+              "word": "还好",
+              "pinyin": "hái hǎo",
+              "meaning": "まあまあ大丈夫、まだましだ"
+            },
+            {
+              "word": "得",
+              "pinyin": "děi",
+              "meaning": "〜しなければならない（助動詞）"
+            },
+            {
+              "word": "剪毛",
+              "pinyin": "jiǎn máo",
+              "meaning": "毛を切る・トリミングする"
+            }
+          ]
+        },
+        {
+          "id": "d1228_11",
+          "speaker": "jieming",
+          "zh": "它一直看着我，好像也很喜欢我。",
+          "pinyin": "Tā yìzhí kànzhe wǒ, hǎoxiàng yě hěn xǐhuan wǒ.",
+          "ja": "ずっと僕のことを見つめてるね、僕のことすごく気に入ってくれたみたい。",
+          "segments": [
+            "它一直看着我，",
+            "好像也很喜欢我。"
+          ],
+          "notes": [
+            {
+              "word": "一直",
+              "pinyin": "yìzhí",
+              "meaning": "ずっと（HSK3）"
+            },
+            {
+              "word": "好像",
+              "pinyin": "hǎoxiàng",
+              "meaning": "まるで〜のようだ（HSK4）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_12",
+          "speaker": "lili",
+          "zh": "当然！它非常喜欢亲近人！对了，你也有狗吗？",
+          "pinyin": "Dāngrán! Tā fēicháng xǐhuan qīnjìn rén! Duìle, nǐ yě yǒu gǒu ma?",
+          "ja": "もちろん！とても人懐っこいのよ！そういえば、あなたも犬を飼っているの？",
+          "segments": [
+            "当然！它非常喜欢亲近人！",
+            "对了，你也有狗吗？"
+          ],
+          "notes": [
+            {
+              "word": "非常",
+              "pinyin": "fēicháng",
+              "meaning": "非常に、とても（HSK2）"
+            },
+            {
+              "word": "亲近",
+              "pinyin": "qīnjìn",
+              "meaning": "親しみやすい、人懐っこい"
+            }
+          ]
+        },
+        {
+          "id": "d1228_13",
+          "speaker": "jieming",
+          "zh": "没有，可是我很喜欢小猫和小狗。",
+          "pinyin": "Méiyǒu, kěshì wǒ hěn xǐhuan xiǎomāo hé xiǎogǒu.",
+          "ja": "飼っていないよ、でも子猫や子犬は大好きだよ。",
+          "segments": [
+            "没有，",
+            "可是我很喜欢小猫和小狗。"
+          ],
+          "notes": [
+            {
+              "word": "可是",
+              "pinyin": "kěshì",
+              "meaning": "しかし、でも（HSK3）"
+            },
+            {
+              "word": "小猫",
+              "pinyin": "xiǎomāo",
+              "meaning": "子猫、猫ちゃん"
+            }
+          ]
+        },
+        {
+          "id": "d1228_14",
+          "speaker": "lili",
+          "zh": "胖胖有一个好朋友，也是一只猫，它们经常在一起玩。",
+          "pinyin": "Pàngpang yǒu yí ge hǎo péngyou, yě shì yì zhī māo, tāmen jīngcháng zài yìqǐ wán.",
+          "ja": "パンパンには仲良しのお友達がいて、それも猫なんだけど、よく一緒に遊んでるよ。",
+          "segments": [
+            "胖胖有一个好朋友，也是一只猫，",
+            "它们经常在一起玩。"
+          ],
+          "notes": [
+            {
+              "word": "只",
+              "pinyin": "zhī",
+              "meaning": "匹（小動物を数える量詞）（HSK3）"
+            },
+            {
+              "word": "一起",
+              "pinyin": "yìqǐ",
+              "meaning": "一緒に（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_15",
+          "speaker": "jieming",
+          "zh": "胖胖最喜欢做什么？",
+          "pinyin": "Pàngpang zuì xǐhuan zuò shénme?",
+          "ja": "パンパンは何をするのが一番好きなの？",
+          "segments": [
+            "胖胖最喜欢做什么？"
+          ],
+          "notes": []
+        },
+        {
+          "id": "d1228_16",
+          "speaker": "lili",
+          "zh": "它最喜欢吃，和你一样，是个“吃货”！",
+          "pinyin": "Tā zuì xǐhuan chī, hé nǐ yíyàng, shì ge \"chīhuò\"!",
+          "ja": "食べることが一番好きで、あなたと同じ「食いしん坊」なの！",
+          "segments": [
+            "它最喜欢吃，",
+            "和你一样，是个“吃货”！"
+          ],
+          "notes": [
+            {
+              "word": "跟/和…一样",
+              "pinyin": "hé... yíyàng",
+              "meaning": "〜と同じだ（HSK3）"
+            },
+            {
+              "word": "吃货",
+              "pinyin": "chīhuò",
+              "meaning": "食いしん坊、グルメな人（口語）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_17",
+          "speaker": "jieming",
+          "zh": "哈哈！胖胖，你小心越吃越胖！",
+          "pinyin": "Hāhā! Pàngpang, nǐ xiǎoxīn yuè chī yuè pàng!",
+          "ja": "はは！パンパン、食べれば食べるほど太っちゃうから気をつけてね！",
+          "segments": [
+            "哈哈！胖胖，",
+            "你小心越吃越胖！"
+          ],
+          "notes": [
+            {
+              "word": "小心",
+              "pinyin": "xiǎoxīn",
+              "meaning": "気をつける（HSK3）"
+            },
+            {
+              "word": "越…越…",
+              "pinyin": "yuè... yuè...",
+              "meaning": "〜すればするほどますます〜（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_18",
+          "speaker": "lili",
+          "zh": "它也非常好动，每天早上起床起得很早。",
+          "pinyin": "Tā yě fēicháng hàodòng, měitiān zǎoshang qǐchuáng qǐ de hěn zǎo.",
+          "ja": "すごく活発で、毎朝起きるのもとても早いのよ。",
+          "segments": [
+            "它也非常好动，",
+            "每天早上起床起得很早。"
+          ],
+          "notes": [
+            {
+              "word": "好动",
+              "pinyin": "hàodòng",
+              "meaning": "活発だ、じっとしていられない（好は4声 hào）"
+            },
+            {
+              "word": "起床",
+              "pinyin": "qǐchuáng",
+              "meaning": "起床する、起きる（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_19",
+          "speaker": "jieming",
+          "zh": "它起床做什么？",
+          "pinyin": "Tā qǐchuáng zuò shénme?",
+          "ja": "起きて何をするの？",
+          "segments": [
+            "它起床做什么？"
+          ],
+          "notes": []
+        },
+        {
+          "id": "d1228_20",
+          "speaker": "lili",
+          "zh": "当然是等着吃饭，也等着和我玩儿。",
+          "pinyin": "Dāngrán shì děngzhe chīfàn, yě děngzhe hé wǒ wánr.",
+          "ja": "もちろんご飯を待ってるし、私と遊ぶのも待ってるのよ。",
+          "segments": [
+            "当然是等着吃饭，",
+            "也等着和我玩儿。"
+          ],
+          "notes": [
+            {
+              "word": "等",
+              "pinyin": "děng",
+              "meaning": "待つ（HSK2）"
+            },
+            {
+              "word": "玩儿",
+              "pinyin": "wánr",
+              "meaning": "遊ぶ（アル化音）（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1228_21",
+          "speaker": "jieming",
+          "zh": "那你每天早上都会被它弄醒吗？",
+          "pinyin": "Nà nǐ měitiān zǎoshang dōu huì bèi tā nòngxǐng ma?",
+          "ja": "じゃあ毎朝、その子に起こされちゃうの？",
+          "segments": [
+            "那你每天早上",
+            "都会被它弄醒吗？"
+          ],
+          "notes": [
+            {
+              "word": "被",
+              "pinyin": "bèi",
+              "meaning": "〜によって（受け身）（HSK3）"
+            },
+            {
+              "word": "弄醒",
+              "pinyin": "nòngxǐng",
+              "meaning": "（音や動きで）目を覚まさせる、起こす"
+            }
+          ]
+        },
+        {
+          "id": "d1228_22",
+          "speaker": "lili",
+          "zh": "当然了！它就像我的闹钟，每天早上六点都会去我的房间找我。",
+          "pinyin": "Dāngrán le! Tā jiù xiàng wǒ de nàozhōng, měitiān zǎoshang liù diǎn dōu huì qù wǒ de fángjiān zhǎo wǒ.",
+          "ja": "もちろん！まるで私の目覚まし時計みたいに、毎朝6時に私の部屋まで探しに来るのよ。",
+          "segments": [
+            "当然了！",
+            "它就像我的闹钟，",
+            "每天早上六点都会去我的房间找我。"
+          ],
+          "notes": [
+            {
+              "word": "像",
+              "pinyin": "xiàng",
+              "meaning": "〜のようだ、〜に似ている（HSK3）"
+            },
+            {
+              "word": "闹钟",
+              "pinyin": "nàozhōng",
+              "meaning": "目覚まし時計"
+            },
+            {
+              "word": "房间",
+              "pinyin": "fángjiān",
+              "meaning": "部屋（HSK2）"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
