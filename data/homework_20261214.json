@@ -1,0 +1,560 @@
+{
+  "id": "homework_20261214",
+  "title": "宿題 2026/12/14 会話レッスン",
+  "description": "For 村上さん20261214.pdf 17ページ（初級会話「去小吃街」）",
+  "dialogues": [
+    {
+      "id": "d20261214_1",
+      "title": "初级对话-17 去小吃街",
+      "level": "初級 (HSK 2-3)",
+      "topic": "屋台街（小吃街）での食べ歩き・焼き鳥・焼き魚・冷たい飲み物",
+      "characters": [
+        {
+          "id": "sufei",
+          "name": "苏飞",
+          "gender": "female",
+          "avatar": "👧",
+          "pitch": 1.05,
+          "rate": 0.95
+        },
+        {
+          "id": "jieming",
+          "name": "杰明",
+          "gender": "male",
+          "avatar": "👨",
+          "pitch": 0.95,
+          "rate": 0.95
+        },
+        {
+          "id": "vendor",
+          "name": "摊主",
+          "gender": "male",
+          "avatar": "🍢",
+          "pitch": 1.0,
+          "rate": 1.0
+        },
+        {
+          "id": "narrator",
+          "name": "旁白",
+          "gender": "female",
+          "avatar": "⏱️",
+          "pitch": 1.0,
+          "rate": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "id": "d1214_1",
+          "speaker": "sufei",
+          "zh": "你看！这里就是我跟你说的小吃街。",
+          "pinyin": "Nǐ kàn! Zhèlǐ jiùshì wǒ gēn nǐ shuō de xiǎochījiē.",
+          "ja": "ほら見て！ここが私が話していた屋台街（グルメストリート）だよ。",
+          "segments": [
+            "你看！",
+            "这里就是我跟你说的小吃街。"
+          ],
+          "notes": [
+            {
+              "word": "小吃街",
+              "pinyin": "xiǎochījiē",
+              "meaning": "屋台街、軽食・B級グルメ通り"
+            },
+            {
+              "word": "跟",
+              "pinyin": "gēn",
+              "meaning": "〜に、〜と（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_2",
+          "speaker": "jieming",
+          "zh": "哇，太香了！好多美食啊！",
+          "pinyin": "Wa, tài xiāng le! Hǎoduō měishí a!",
+          "ja": "わあ、すごくいい匂い！美味しいものがたくさんあるね！",
+          "segments": [
+            "哇，太香了！",
+            "好多美食啊！"
+          ],
+          "notes": [
+            {
+              "word": "香",
+              "pinyin": "xiāng",
+              "meaning": "いい香りだ、香ばしい（HSK3）"
+            },
+            {
+              "word": "好多",
+              "pinyin": "hǎoduō",
+              "meaning": "とてもたくさんの"
+            },
+            {
+              "word": "美食",
+              "pinyin": "měishí",
+              "meaning": "グルメ、美味しい料理"
+            }
+          ]
+        },
+        {
+          "id": "d1214_3",
+          "speaker": "sufei",
+          "zh": "当然！这里的小吃又便宜又好吃！",
+          "pinyin": "Dāngrán! Zhèlǐ de xiǎochī yòu piányi yòu hǎochī!",
+          "ja": "もちろん！ここの軽食は安くて美味しいんだよ！",
+          "segments": [
+            "当然！",
+            "这里的小吃又便宜又好吃！"
+          ],
+          "notes": [
+            {
+              "word": "又…又…",
+              "pinyin": "yòu... yòu...",
+              "meaning": "〜でもあり〜でもある（HSK3）"
+            },
+            {
+              "word": "便宜",
+              "pinyin": "piányi",
+              "meaning": "安い（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_4",
+          "speaker": "jieming",
+          "zh": "真是太热闹了！",
+          "pinyin": "Zhēnshì tài rènào le!",
+          "ja": "本当にすごく賑やかだね！",
+          "segments": [
+            "真是太热闹了！"
+          ],
+          "notes": [
+            {
+              "word": "热闹",
+              "pinyin": "rènào",
+              "meaning": "賑やかだ（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_5",
+          "speaker": "sufei",
+          "zh": "对啊！特别是中午和晚上。",
+          "pinyin": "Duì a! Tèbié shì zhōngwǔ hé wǎnshang.",
+          "ja": "そうなの！特にお昼と夜がね。",
+          "segments": [
+            "对啊！",
+            "特别是中午和晚上。"
+          ],
+          "notes": [
+            {
+              "word": "特别",
+              "pinyin": "tèbié",
+              "meaning": "特に、とりわけ（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_6",
+          "speaker": "jieming",
+          "zh": "在英国，下午五点半以后，多数商店都关门了。",
+          "pinyin": "Zài Yīngguó, xiàwǔ wǔ diǎn bàn yǐhòu, duōshù shāngdiàn dōu guānmén le.",
+          "ja": "イギリスでは、午後5時半を過ぎると、大部分のお店が閉まってしまうんだ。",
+          "segments": [
+            "在英国，下午五点半以后，",
+            "多数商店都关门了。"
+          ],
+          "notes": [
+            {
+              "word": "以后",
+              "pinyin": "yǐhòu",
+              "meaning": "〜の後、〜以降（HSK2）"
+            },
+            {
+              "word": "多数",
+              "pinyin": "duōshù",
+              "meaning": "大多数、大部分"
+            },
+            {
+              "word": "关门",
+              "pinyin": "guānmén",
+              "meaning": "店を閉める、閉店する（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_7",
+          "speaker": "sufei",
+          "zh": "在中国，所有的商店在五点半后，最热闹！",
+          "pinyin": "Zài Zhōngguó, suǒyǒu de shāngdiàn zài wǔ diǎn bàn hòu, zuì rènào!",
+          "ja": "中国では、すべてのお店が5時半以降が一番賑やかなんだよ！",
+          "segments": [
+            "在中国，",
+            "所有的商店在五点半后，最热闹！"
+          ],
+          "notes": [
+            {
+              "word": "所有",
+              "pinyin": "suǒyǒu",
+              "meaning": "すべての、あらゆる（HSK4）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_8",
+          "speaker": "jieming",
+          "zh": "我真喜欢这样的生活。对了，你经常来这里吃东西吗？",
+          "pinyin": "Wǒ zhēn xǐhuan zhèyàng de shēnghuó. Duìle, nǐ jīngcháng lái zhèlǐ chī dōngxi ma?",
+          "ja": "こういう生活、本当に好きだな。そういえば、君はよくここへ食べに来るの？",
+          "segments": [
+            "我真喜欢这样的生活。",
+            "对了，你经常来这里吃东西吗？"
+          ],
+          "notes": [
+            {
+              "word": "生活",
+              "pinyin": "shēnghuó",
+              "meaning": "生活（HSK3）"
+            },
+            {
+              "word": "经常",
+              "pinyin": "jīngcháng",
+              "meaning": "よく、しょっちゅう（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_9",
+          "speaker": "sufei",
+          "zh": "是啊！我常常下班后来。",
+          "pinyin": "Shì a! Wǒ chángcháng xiàbān hòu lái.",
+          "ja": "うん！仕事が終わった後にいつも来るよ。",
+          "segments": [
+            "是啊！",
+            "我常常下班后来。"
+          ],
+          "notes": [
+            {
+              "word": "常常",
+              "pinyin": "chángcháng",
+              "meaning": "いつも、よく（HSK2）"
+            },
+            {
+              "word": "下班",
+              "pinyin": "xiàbān",
+              "meaning": "仕事が終わる、退勤する（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_10",
+          "speaker": "jieming",
+          "zh": "你最喜欢吃什么小吃？",
+          "pinyin": "Nǐ zuì xǐhuan chī shénme xiǎochī?",
+          "ja": "どんな軽食（屋台グルメ）が一番好き？",
+          "segments": [
+            "你最喜欢吃什么小吃？"
+          ],
+          "notes": [
+            {
+              "word": "最",
+              "pinyin": "zuì",
+              "meaning": "最も、一番（HSK2）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_11",
+          "speaker": "sufei",
+          "zh": "我最喜欢吃烤鱼，你呢？",
+          "pinyin": "Wǒ zuì xǐhuan chī kǎoyú, nǐ ne?",
+          "ja": "私は焼き魚が一番好き、あなたは？",
+          "segments": [
+            "我最喜欢吃烤鱼，",
+            "你呢？"
+          ],
+          "notes": [
+            {
+              "word": "烤",
+              "pinyin": "kǎo",
+              "meaning": "焼く、炙る"
+            },
+            {
+              "word": "烤鱼",
+              "pinyin": "kǎoyú",
+              "meaning": "焼き魚"
+            }
+          ]
+        },
+        {
+          "id": "d1214_12",
+          "speaker": "jieming",
+          "zh": "我最喜欢吃烤鸡腿。",
+          "pinyin": "Wǒ zuì xǐhuan chī kǎo jītuǐ.",
+          "ja": "僕はローストチキンレッグ（焼き鶏もも肉）が一番好きだよ。",
+          "segments": [
+            "我最喜欢吃烤鸡腿。"
+          ],
+          "notes": [
+            {
+              "word": "烤鸡腿",
+              "pinyin": "kǎo jītuǐ",
+              "meaning": "ローストチキンレッグ、鶏もも焼き"
+            }
+          ]
+        },
+        {
+          "id": "d1214_13",
+          "speaker": "sufei",
+          "zh": "好！那今天我就请你吃烤鸡腿。",
+          "pinyin": "Hǎo! Nà jīntiān wǒ jiù qǐng nǐ chī kǎo jītuǐ.",
+          "ja": "よし！じゃあ今日は私が焼き鶏もも肉をご馳走してあげるね。",
+          "segments": [
+            "好！",
+            "那今天我就请你吃烤鸡腿。"
+          ],
+          "notes": [
+            {
+              "word": "请",
+              "pinyin": "qǐng",
+              "meaning": "おごる、ご馳走する（HSK1）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_14",
+          "speaker": "jieming",
+          "zh": "哇！谢谢你！看着这些美食，我觉得快饿死了。",
+          "pinyin": "Wa! Xièxie nǐ! Kànzhe zhèxiē měishí, wǒ juéde kuài è sǐ le.",
+          "ja": "わあ！ありがとう！この美味しい料理を見ていたら、お腹がペコペコで死にそうだよ。",
+          "segments": [
+            "哇！谢谢你！",
+            "看着这些美食，",
+            "我觉得快饿死了。"
+          ],
+          "notes": [
+            {
+              "word": "看着",
+              "pinyin": "kànzhe",
+              "meaning": "見ながら、見て（動作の持続「着」）（HSK2）"
+            },
+            {
+              "word": "饿死了",
+              "pinyin": "è sǐ le",
+              "meaning": "お腹が空きすぎて死にそうだ（強調表現）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_15",
+          "speaker": "sufei",
+          "zh": "你看，那里有个烧烤摊，我们过去吧。",
+          "pinyin": "Nǐ kàn, nàlǐ yǒu ge shāokǎotān, wǒmen guòqù ba.",
+          "ja": "見て、あそこに串焼き（バーベキュー）の屋台があるよ、あっちに行こう。",
+          "segments": [
+            "你看，那里有个烧烤摊，",
+            "我们过去吧。"
+          ],
+          "notes": [
+            {
+              "word": "烧烤摊",
+              "pinyin": "shāokǎotān",
+              "meaning": "串焼き・バーベキューの屋台"
+            },
+            {
+              "word": "过去",
+              "pinyin": "guòqù",
+              "meaning": "（向こうへ）行く（HSK3）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_16",
+          "speaker": "sufei",
+          "zh": "老板，来一份烤鱼和一份烤鸡腿。",
+          "pinyin": "Lǎobǎn, lái yí fèn kǎoyú hé yí fèn kǎo jītuǐ.",
+          "ja": "大将（店主さん）、焼き魚を1人前と焼き鶏もも肉を1人前ください。",
+          "segments": [
+            "老板，",
+            "来一份烤鱼和一份烤鸡腿。"
+          ],
+          "notes": [
+            {
+              "word": "老板",
+              "pinyin": "lǎobǎn",
+              "meaning": "店主、オーナー（呼びかけ）（HSK4）"
+            },
+            {
+              "word": "来",
+              "pinyin": "lái",
+              "meaning": "（注文で）〜をください（HSK1）"
+            },
+            {
+              "word": "份",
+              "pinyin": "fèn",
+              "meaning": "〜人前、〜つ（料理の量詞）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_17",
+          "speaker": "vendor",
+          "zh": "好！一共25块，请在这里扫码付款！",
+          "pinyin": "Hǎo! Yígòng èrshíwǔ kuài, qǐng zài zhèlǐ sǎomǎ fùkuǎn!",
+          "ja": "はいよ！合計25元です、こちらでQRコードをスキャンしてお支払いください！",
+          "segments": [
+            "好！一共25块，",
+            "请在这里扫码付款！"
+          ],
+          "notes": [
+            {
+              "word": "一共",
+              "pinyin": "yígòng",
+              "meaning": "合計で（HSK3）"
+            },
+            {
+              "word": "扫码",
+              "pinyin": "sǎomǎ",
+              "meaning": "QRコードをスキャンする"
+            },
+            {
+              "word": "付款",
+              "pinyin": "fùkuǎn",
+              "meaning": "支払う、決済する"
+            }
+          ]
+        },
+        {
+          "id": "d1214_18",
+          "speaker": "sufei",
+          "zh": "好的。",
+          "pinyin": "Hǎo de.",
+          "ja": "はい、わかりました。",
+          "segments": [
+            "好的。"
+          ],
+          "notes": []
+        },
+        {
+          "id": "d1214_19",
+          "speaker": "narrator",
+          "zh": "10分钟后...",
+          "pinyin": "Shí fēnzhōng hòu...",
+          "ja": "10分後……",
+          "segments": [
+            "10分钟后..."
+          ],
+          "notes": [
+            {
+              "word": "分钟",
+              "pinyin": "fēnzhōng",
+              "meaning": "〜分間（HSK1）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_20",
+          "speaker": "jieming",
+          "zh": "真是太好吃了！我有点儿渴了，想喝冷饮，你呢？",
+          "pinyin": "Zhēnshì tài hǎochī le! Wǒ yǒudiǎnr kě le, xiǎng hē lěngyǐn, nǐ ne?",
+          "ja": "本当にめちゃくちゃ美味しかった！ちょっと喉が渇いたから、冷たい飲み物が飲みたいな。君は？",
+          "segments": [
+            "真是太好吃了！",
+            "我有点儿渴了，想喝冷饮，",
+            "你呢？"
+          ],
+          "notes": [
+            {
+              "word": "有点儿",
+              "pinyin": "yǒudiǎnr",
+              "meaning": "少し、ちょっと（HSK3）"
+            },
+            {
+              "word": "渴",
+              "pinyin": "kě",
+              "meaning": "喉が渇く（HSK3）"
+            },
+            {
+              "word": "冷饮",
+              "pinyin": "lěngyǐn",
+              "meaning": "冷たい飲み物"
+            }
+          ]
+        },
+        {
+          "id": "d1214_21",
+          "speaker": "sufei",
+          "zh": "可以啊！刚吃完烧烤，我也觉得有点儿热！",
+          "pinyin": "Kěyǐ a! Gāng chīwán shāokǎo, wǒ yě juéde yǒudiǎnr rè!",
+          "ja": "いいね！バーベキューを食べ終わったばかりで、私もちょっと暑いと思ってたところ！",
+          "segments": [
+            "可以啊！",
+            "刚吃完烧烤，",
+            "我也觉得有点儿热！"
+          ],
+          "notes": [
+            {
+              "word": "刚",
+              "pinyin": "gāng",
+              "meaning": "ちょうど〜したばかり（HSK3）"
+            },
+            {
+              "word": "吃完",
+              "pinyin": "chīwán",
+              "meaning": "食べ終わる（結果補語）"
+            }
+          ]
+        },
+        {
+          "id": "d1214_22",
+          "speaker": "jieming",
+          "zh": "那我们去买两杯冷饮吧。",
+          "pinyin": "Nà wǒmen qù mǎi liǎng bēi lěngyǐn ba.",
+          "ja": "じゃあ冷たい飲み物を2杯買いに行こうよ。",
+          "segments": [
+            "那我们去买两杯冷饮吧。"
+          ],
+          "notes": [
+            {
+              "word": "两杯",
+              "pinyin": "liǎng bēi",
+              "meaning": "2杯"
+            }
+          ]
+        },
+        {
+          "id": "d1214_23",
+          "speaker": "sufei",
+          "zh": "好！",
+          "pinyin": "Hǎo!",
+          "ja": "うん！",
+          "segments": [
+            "好！"
+          ],
+          "notes": []
+        },
+        {
+          "id": "d1214_24",
+          "speaker": "jieming",
+          "zh": "你看，这条街的后面有个冷饮店，我们过去吧。",
+          "pinyin": "Nǐ kàn, zhè tiáo jiē de hòumiàn yǒu ge lěngyǐndiàn, wǒmen guòqù ba.",
+          "ja": "ほら、この通りの裏に冷たい飲み物のお店があるよ、あっちに行こう。",
+          "segments": [
+            "你看，这条街的后面有个冷饮店，",
+            "我们过去吧。"
+          ],
+          "notes": [
+            {
+              "word": "条",
+              "pinyin": "tiáo",
+              "meaning": "通り・道などを数える量詞（HSK3）"
+            },
+            {
+              "word": "冷饮店",
+              "pinyin": "lěngyǐndiàn",
+              "meaning": "冷たい飲み物のお店、ドリンクスタンド"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
